@@ -4,7 +4,7 @@
 
 package:
   name: r-statcheck
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 486ebf010778f14fc462809fd85d5acb66161f0d0179eca7d36224ce7bbf0c03
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
